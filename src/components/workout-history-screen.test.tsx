@@ -71,10 +71,10 @@ describe("workout history screen", () => {
 
     await fireEvent.press(screen.getByText("All workouts"));
 
-    expect(screen.getByText("View & edit →")).toBeTruthy();
+    expect(screen.getByText("Edit workout →")).toBeTruthy();
     expect(screen.getByText("working sets")).toBeTruthy();
 
-    await fireEvent.press(screen.getByText("View & edit →"));
+    await fireEvent.press(screen.getByText("Edit workout →"));
 
     expect(useAppStore.getState().editingWorkout?.id).toBe(completedWorkout.id);
     expect(router.push).toHaveBeenCalledWith({

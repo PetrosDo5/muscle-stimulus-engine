@@ -166,7 +166,7 @@ export default function HomeScreen() {
               </AppText>
             </View>
             <AppText variant="label" color={colors.accent}>
-              Open →
+              Edit →
             </AppText>
           </Card>
         ))

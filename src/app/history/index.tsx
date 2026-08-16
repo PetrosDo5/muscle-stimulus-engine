@@ -48,7 +48,7 @@ function WorkoutHistoryCard({ workout }: { workout: WorkoutSession }) {
           <AppText variant="caption">Saved workout</AppText>
         </View>
         <AppText variant="label" color={colors.accent}>
-          View & edit →
+          Edit workout →
         </AppText>
       </View>
 
@@ -116,7 +116,7 @@ export default function WorkoutHistoryScreen() {
         badge={fullHistory ? `${history.length} saved` : "Free plan"}
         description={
           fullHistory
-            ? "Today is selected when the calendar opens. Highlighted days contain saved workouts—choose one to review or edit it."
+            ? "Choose any saved workout to add or remove exercises, update sets, change its date, or delete it."
             : "Free includes the current week. Older workouts remain safely stored and become visible again with Premium."
         }
         eyebrow={fullHistory ? "Workout calendar" : "Current week history"}

@@ -111,6 +111,16 @@ describe("completed workout editing", () => {
     expect(useAppStore.getState().editingWorkout).toBeNull();
   });
 
+  test("deletes a completed workout and clears its editing draft", () => {
+    useAppStore.getState().startEditingWorkout(completedWorkout.id);
+
+    const deleted = useAppStore.getState().deleteWorkout(completedWorkout.id);
+
+    expect(deleted).toBe(true);
+    expect(useAppStore.getState().history).toHaveLength(0);
+    expect(useAppStore.getState().editingWorkout).toBeNull();
+  });
+
   test("changes a saved workout date and reorders calendar history", () => {
     const newerWorkout: WorkoutSession = {
       ...completedWorkout,

@@ -382,3 +382,15 @@ export async function syncWorkout(workout: WorkoutSession): Promise<void> {
 
   throwIfError(error);
 }
+
+export async function deleteWorkoutFromCloud(workoutId: string): Promise<void> {
+  const client = getClient();
+  const userId = await getAuthenticatedUserId();
+  const { error } = await client
+    .from("workouts")
+    .delete()
+    .eq("user_id", userId)
+    .eq("client_id", workoutId);
+
+  throwIfError(error);
+}

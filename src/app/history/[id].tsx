@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from "expo-router";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Alert, Pressable, StyleSheet, View } from "react-native";
 import { Button } from "@/components/button";
 import { Card } from "@/components/card";
@@ -22,6 +22,8 @@ export default function EditWorkoutScreen() {
     (state) => state.cancelEditingWorkout,
   );
   const saveEditingWorkout = useAppStore((state) => state.saveEditingWorkout);
+  const deleteWorkout = useAppStore((state) => state.deleteWorkout);
+  const [confirmingDelete, setConfirmingDelete] = useState(false);
   const sourceWorkout = history.find((workout) => workout.id === workoutId);
 
   useEffect(() => {
@@ -67,6 +69,11 @@ export default function EditWorkoutScreen() {
       "Workout updated",
       "Your changes were saved to the same workout.",
     );
+    router.dismissTo("/history");
+  };
+
+  const deleteSavedWorkout = () => {
+    if (!deleteWorkout(workout.id)) return;
     router.dismissTo("/history");
   };
 
@@ -179,6 +186,33 @@ export default function EditWorkoutScreen() {
       <AppText variant="caption" style={styles.disclaimer}>
         Saving updates this workout in place. It does not create a duplicate.
       </AppText>
+
+      {confirmingDelete ? (
+        <Card style={styles.deleteConfirmation}>
+          <AppText variant="heading">Delete this workout?</AppText>
+          <AppText color={colors.mutedStrong}>
+            This removes the workout and all of its exercises and sets. This
+            action cannot be undone.
+          </AppText>
+          <Button
+            label="Yes, delete workout"
+            onPress={deleteSavedWorkout}
+            variant="danger"
+          />
+          <Button
+            label="Keep workout"
+            onPress={() => setConfirmingDelete(false)}
+            variant="ghost"
+          />
+        </Card>
+      ) : (
+        <Button
+          label="Delete workout"
+          onPress={() => setConfirmingDelete(true)}
+          style={styles.deleteButton}
+          variant="danger"
+        />
+      )}
     </Screen>
   );
 }
@@ -206,5 +240,12 @@ const styles = StyleSheet.create({
   exerciseList: { gap: 12, marginBottom: 12 },
   saveButton: { marginTop: 10 },
   disclaimer: { textAlign: "center", paddingHorizontal: 12 },
+  deleteButton: { marginTop: 20 },
+  deleteConfirmation: {
+    gap: 12,
+    marginTop: 20,
+    backgroundColor: colors.redSoft,
+    borderColor: "#693334",
+  },
   notFoundCard: { gap: 8, marginTop: 28 },
 });

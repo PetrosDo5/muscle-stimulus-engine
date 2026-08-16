@@ -18,6 +18,7 @@ import {
 import { createId } from "@/lib/id";
 import { isSupabaseConfigured } from "@/services/supabase/client";
 import {
+  deleteWorkoutFromCloud,
   syncFavoriteExercise,
   syncUserProfile,
   syncWorkout,
@@ -112,6 +113,7 @@ type AppState = {
   startEditingWorkout: (workoutId: string) => boolean;
   cancelEditingWorkout: () => void;
   saveEditingWorkout: () => WorkoutSession | null;
+  deleteWorkout: (workoutId: string) => boolean;
   finishWorkout: () => WorkoutSession | null;
   discardWorkout: () => void;
   toggleFavorite: (exerciseId: string) => void;
@@ -489,6 +491,22 @@ export const useAppStore = create<AppState>()(
           }));
           runCloudSync(() => syncWorkout(saved));
           return saved;
+        },
+        deleteWorkout: (workoutId) => {
+          if (!get().history.some((workout) => workout.id === workoutId)) {
+            return false;
+          }
+          set((state) => ({
+            history: state.history.filter(
+              (workout) => workout.id !== workoutId,
+            ),
+            editingWorkout:
+              state.editingWorkout?.id === workoutId
+                ? null
+                : state.editingWorkout,
+          }));
+          runCloudSync(() => deleteWorkoutFromCloud(workoutId));
+          return true;
         },
         finishWorkout: () => {
           const workout = get().currentWorkout;
