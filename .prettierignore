@@ -1,0 +1,5 @@
+assets/data/model-v0.1.json
+outputs/
+pnpm-lock.yaml
+reference/
+supabase/seed.sql

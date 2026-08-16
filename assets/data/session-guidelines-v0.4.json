@@ -1,0 +1,112 @@
+[
+  {
+    "muscleId": "Chest_Mid",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Chest_Upper",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Chest_Lower",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Lats",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Upper_Back",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Rhomboids",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Traps_Upper",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 35
+  },
+  {
+    "muscleId": "Traps_MidLower",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Delts_Front",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 35
+  },
+  {
+    "muscleId": "Delts_Side",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Delts_Rear",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Biceps",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Brachialis_Forearms",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Triceps",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Quads",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Hamstrings",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Glutes",
+    "sessionMinEct": 20,
+    "sessionSoftCapEct": 50
+  },
+  {
+    "muscleId": "Adductors",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Calves_Gastroc",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Calves_Soleus",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Abs",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 40
+  },
+  {
+    "muscleId": "Spinal_Erectors",
+    "sessionMinEct": 15,
+    "sessionSoftCapEct": 35
+  }
+]

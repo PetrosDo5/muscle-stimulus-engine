@@ -1,0 +1,2046 @@
+{
+  "model_version": "0.1",
+  "unit": "ECT",
+  "full_direct_set_equivalent": 10,
+  "rules": {
+    "weight_affects_ect": false,
+    "reps_affect_ect": false,
+    "logged_sets_assumed_working_sets": true,
+    "warmup_sets_ect": 0
+  },
+  "muscles": [
+    {
+      "muscle_id": "Chest_Mid",
+      "name_gr": "Στήθος – μέση/στερνική μοίρα",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 12,
+      "weekly_targets_ect": {
+        "1": 74,
+        "2": 98,
+        "3": 120,
+        "4": 130,
+        "5": 137,
+        "6": 142
+      }
+    },
+    {
+      "muscle_id": "Chest_Upper",
+      "name_gr": "Άνω στήθος – κλειδική μοίρα",
+      "size_class": "Regional",
+      "base_set_equiv_3_days": 8,
+      "weekly_targets_ect": {
+        "1": 50,
+        "2": 66,
+        "3": 80,
+        "4": 86,
+        "5": 91,
+        "6": 94
+      }
+    },
+    {
+      "muscle_id": "Chest_Lower",
+      "name_gr": "Κάτω στήθος",
+      "size_class": "Regional",
+      "base_set_equiv_3_days": 6,
+      "weekly_targets_ect": {
+        "1": 37,
+        "2": 49,
+        "3": 60,
+        "4": 65,
+        "5": 68,
+        "6": 71
+      }
+    },
+    {
+      "muscle_id": "Lats",
+      "name_gr": "Πλατύς ραχιαίος",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 12,
+      "weekly_targets_ect": {
+        "1": 74,
+        "2": 98,
+        "3": 120,
+        "4": 130,
+        "5": 137,
+        "6": 142
+      }
+    },
+    {
+      "muscle_id": "Upper_Back",
+      "name_gr": "Άνω/μέση πλάτη (γενικά)",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 10,
+      "weekly_targets_ect": {
+        "1": 62,
+        "2": 82,
+        "3": 100,
+        "4": 108,
+        "5": 114,
+        "6": 118
+      }
+    },
+    {
+      "muscle_id": "Rhomboids",
+      "name_gr": "Ρομβοειδείς",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Traps_Upper",
+      "name_gr": "Άνω τραπεζοειδής",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Traps_MidLower",
+      "name_gr": "Μέσος/κάτω τραπεζοειδής",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Delts_Front",
+      "name_gr": "Πρόσθιος δελτοειδής",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 6,
+      "weekly_targets_ect": {
+        "1": 37,
+        "2": 49,
+        "3": 60,
+        "4": 65,
+        "5": 68,
+        "6": 71
+      }
+    },
+    {
+      "muscle_id": "Delts_Side",
+      "name_gr": "Πλάγιος δελτοειδής",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 10,
+      "weekly_targets_ect": {
+        "1": 62,
+        "2": 82,
+        "3": 100,
+        "4": 108,
+        "5": 114,
+        "6": 118
+      }
+    },
+    {
+      "muscle_id": "Delts_Rear",
+      "name_gr": "Οπίσθιος δελτοειδής",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 9,
+      "weekly_targets_ect": {
+        "1": 56,
+        "2": 74,
+        "3": 90,
+        "4": 97,
+        "5": 103,
+        "6": 106
+      }
+    },
+    {
+      "muscle_id": "Biceps",
+      "name_gr": "Δικέφαλος βραχιόνιος",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 9,
+      "weekly_targets_ect": {
+        "1": 56,
+        "2": 74,
+        "3": 90,
+        "4": 97,
+        "5": 103,
+        "6": 106
+      }
+    },
+    {
+      "muscle_id": "Brachialis_Forearms",
+      "name_gr": "Βραχιόνιος/βραχιονοκερκιδικός/πήχεις",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Triceps",
+      "name_gr": "Τρικέφαλος",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 10,
+      "weekly_targets_ect": {
+        "1": 62,
+        "2": 82,
+        "3": 100,
+        "4": 108,
+        "5": 114,
+        "6": 118
+      }
+    },
+    {
+      "muscle_id": "Quads",
+      "name_gr": "Τετρακέφαλοι",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 12,
+      "weekly_targets_ect": {
+        "1": 74,
+        "2": 98,
+        "3": 120,
+        "4": 130,
+        "5": 137,
+        "6": 142
+      }
+    },
+    {
+      "muscle_id": "Hamstrings",
+      "name_gr": "Οπίσθιοι μηριαίοι",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 10,
+      "weekly_targets_ect": {
+        "1": 62,
+        "2": 82,
+        "3": 100,
+        "4": 108,
+        "5": 114,
+        "6": 118
+      }
+    },
+    {
+      "muscle_id": "Glutes",
+      "name_gr": "Γλουτιαίοι",
+      "size_class": "Large",
+      "base_set_equiv_3_days": 12,
+      "weekly_targets_ect": {
+        "1": 74,
+        "2": 98,
+        "3": 120,
+        "4": 130,
+        "5": 137,
+        "6": 142
+      }
+    },
+    {
+      "muscle_id": "Adductors",
+      "name_gr": "Προσαγωγοί",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Calves_Gastroc",
+      "name_gr": "Γαστροκνήμιος",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 8,
+      "weekly_targets_ect": {
+        "1": 50,
+        "2": 66,
+        "3": 80,
+        "4": 86,
+        "5": 91,
+        "6": 94
+      }
+    },
+    {
+      "muscle_id": "Calves_Soleus",
+      "name_gr": "Υποκνημίδιος",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    },
+    {
+      "muscle_id": "Abs",
+      "name_gr": "Κοιλιακοί",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 8,
+      "weekly_targets_ect": {
+        "1": 50,
+        "2": 66,
+        "3": 80,
+        "4": 86,
+        "5": 91,
+        "6": 94
+      }
+    },
+    {
+      "muscle_id": "Spinal_Erectors",
+      "name_gr": "Εκτείνοντες ράχης",
+      "size_class": "Small",
+      "base_set_equiv_3_days": 7,
+      "weekly_targets_ect": {
+        "1": 43,
+        "2": 57,
+        "3": 70,
+        "4": 76,
+        "5": 80,
+        "6": 83
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "EX001",
+      "name": "Barbell Bench Press",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 5,
+        "Delts_Front": 4
+      }
+    },
+    {
+      "exercise_id": "EX002",
+      "name": "Dumbbell Bench Press",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 4,
+        "Delts_Front": 4
+      }
+    },
+    {
+      "exercise_id": "EX003",
+      "name": "Machine Chest Press",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 4,
+        "Delts_Front": 3
+      }
+    },
+    {
+      "exercise_id": "EX004",
+      "name": "Smith Machine Bench Press",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Smith",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 5,
+        "Delts_Front": 4
+      }
+    },
+    {
+      "exercise_id": "EX005",
+      "name": "Incline Barbell Bench Press (15–30°)",
+      "category": "Chest",
+      "movement_pattern": "Incline press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Upper": 10,
+        "Chest_Mid": 6,
+        "Triceps": 4,
+        "Delts_Front": 5
+      }
+    },
+    {
+      "exercise_id": "EX006",
+      "name": "Incline Dumbbell Press (15–30°)",
+      "category": "Chest",
+      "movement_pattern": "Incline press",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Upper": 10,
+        "Chest_Mid": 6,
+        "Triceps": 4,
+        "Delts_Front": 5
+      }
+    },
+    {
+      "exercise_id": "EX007",
+      "name": "Incline Machine Press",
+      "category": "Chest",
+      "movement_pattern": "Incline press",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Upper": 10,
+        "Chest_Mid": 6,
+        "Triceps": 4,
+        "Delts_Front": 4
+      }
+    },
+    {
+      "exercise_id": "EX008",
+      "name": "High-Incline Press (45–60°)",
+      "category": "Chest",
+      "movement_pattern": "High incline press",
+      "equipment": "Barbell/Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Upper": 7,
+        "Chest_Mid": 3,
+        "Delts_Front": 9,
+        "Triceps": 4
+      }
+    },
+    {
+      "exercise_id": "EX009",
+      "name": "Decline Barbell Bench Press",
+      "category": "Chest",
+      "movement_pattern": "Decline press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Lower": 10,
+        "Chest_Mid": 7,
+        "Triceps": 5,
+        "Delts_Front": 2
+      }
+    },
+    {
+      "exercise_id": "EX010",
+      "name": "Decline Dumbbell Press",
+      "category": "Chest",
+      "movement_pattern": "Decline press",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Lower": 10,
+        "Chest_Mid": 7,
+        "Triceps": 4,
+        "Delts_Front": 2
+      }
+    },
+    {
+      "exercise_id": "EX011",
+      "name": "Chest Dip (forward lean)",
+      "category": "Chest",
+      "movement_pattern": "Dip",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Lower": 10,
+        "Chest_Mid": 7,
+        "Triceps": 6,
+        "Delts_Front": 3
+      }
+    },
+    {
+      "exercise_id": "EX012",
+      "name": "Push-Up",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 9,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 4,
+        "Delts_Front": 3,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX013",
+      "name": "Weighted Push-Up",
+      "category": "Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Bodyweight/Load",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 2,
+        "Chest_Lower": 2,
+        "Triceps": 4,
+        "Delts_Front": 3,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX014",
+      "name": "Pec Deck Fly",
+      "category": "Chest",
+      "movement_pattern": "Horizontal adduction",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 3,
+        "Chest_Lower": 3,
+        "Delts_Front": 1
+      }
+    },
+    {
+      "exercise_id": "EX015",
+      "name": "Cable Fly (mid-height)",
+      "category": "Chest",
+      "movement_pattern": "Horizontal adduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 10,
+        "Chest_Upper": 3,
+        "Chest_Lower": 3,
+        "Delts_Front": 1
+      }
+    },
+    {
+      "exercise_id": "EX016",
+      "name": "Low-to-High Cable Fly",
+      "category": "Chest",
+      "movement_pattern": "Upward adduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Upper": 10,
+        "Chest_Mid": 5,
+        "Delts_Front": 2
+      }
+    },
+    {
+      "exercise_id": "EX017",
+      "name": "High-to-Low Cable Fly",
+      "category": "Chest",
+      "movement_pattern": "Downward adduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Lower": 10,
+        "Chest_Mid": 5,
+        "Delts_Front": 1
+      }
+    },
+    {
+      "exercise_id": "EX018",
+      "name": "Dumbbell Fly",
+      "category": "Chest",
+      "movement_pattern": "Horizontal adduction",
+      "equipment": "Dumbbells",
+      "confidence": "Low-Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 9,
+        "Chest_Upper": 3,
+        "Chest_Lower": 3,
+        "Delts_Front": 1
+      }
+    },
+    {
+      "exercise_id": "EX019",
+      "name": "Svend Press / Plate Press",
+      "category": "Chest",
+      "movement_pattern": "Horizontal adduction press",
+      "equipment": "Plate",
+      "confidence": "Low",
+      "notes": "",
+      "ect_per_working_set": {
+        "Chest_Mid": 7,
+        "Chest_Upper": 2,
+        "Triceps": 2,
+        "Delts_Front": 2
+      }
+    },
+    {
+      "exercise_id": "EX020",
+      "name": "Wide-Grip Lat Pulldown",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Upper_Back": 4,
+        "Rhomboids": 2,
+        "Biceps": 5,
+        "Brachialis_Forearms": 3,
+        "Delts_Rear": 2
+      }
+    },
+    {
+      "exercise_id": "EX021",
+      "name": "Neutral-Grip Lat Pulldown",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 10,
+        "Upper_Back": 3,
+        "Biceps": 5,
+        "Brachialis_Forearms": 4,
+        "Delts_Rear": 1
+      }
+    },
+    {
+      "exercise_id": "EX022",
+      "name": "Close Supinated Lat Pulldown",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Biceps": 7,
+        "Brachialis_Forearms": 4,
+        "Upper_Back": 2
+      }
+    },
+    {
+      "exercise_id": "EX023",
+      "name": "Pull-Up (pronated)",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 10,
+        "Upper_Back": 4,
+        "Biceps": 5,
+        "Brachialis_Forearms": 4,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX024",
+      "name": "Chin-Up (supinated)",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Biceps": 8,
+        "Brachialis_Forearms": 4,
+        "Upper_Back": 3,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX025",
+      "name": "Assisted Pull-Up",
+      "category": "Back",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Upper_Back": 4,
+        "Biceps": 5,
+        "Brachialis_Forearms": 3
+      }
+    },
+    {
+      "exercise_id": "EX026",
+      "name": "Straight-Arm Cable Pulldown",
+      "category": "Back",
+      "movement_pattern": "Shoulder extension",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 10,
+        "Chest_Lower": 1,
+        "Triceps": 2,
+        "Abs": 1
+      }
+    },
+    {
+      "exercise_id": "EX027",
+      "name": "Machine Pullover",
+      "category": "Back",
+      "movement_pattern": "Shoulder extension",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 10,
+        "Chest_Lower": 1,
+        "Triceps": 2
+      }
+    },
+    {
+      "exercise_id": "EX028",
+      "name": "Barbell Bent-Over Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 9,
+        "Rhomboids": 8,
+        "Lats": 7,
+        "Delts_Rear": 5,
+        "Traps_MidLower": 6,
+        "Biceps": 5,
+        "Brachialis_Forearms": 3,
+        "Spinal_Erectors": 4
+      }
+    },
+    {
+      "exercise_id": "EX029",
+      "name": "Pendlay Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 9,
+        "Rhomboids": 8,
+        "Lats": 6,
+        "Delts_Rear": 5,
+        "Traps_MidLower": 6,
+        "Biceps": 5,
+        "Spinal_Erectors": 3
+      }
+    },
+    {
+      "exercise_id": "EX030",
+      "name": "Chest-Supported T-Bar Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Machine/Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 10,
+        "Rhomboids": 8,
+        "Lats": 7,
+        "Delts_Rear": 6,
+        "Traps_MidLower": 7,
+        "Biceps": 5
+      }
+    },
+    {
+      "exercise_id": "EX031",
+      "name": "T-Bar Row (unsupported)",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 9,
+        "Rhomboids": 8,
+        "Lats": 7,
+        "Delts_Rear": 5,
+        "Traps_MidLower": 6,
+        "Biceps": 5,
+        "Spinal_Erectors": 4
+      }
+    },
+    {
+      "exercise_id": "EX032",
+      "name": "Seated Cable Row (neutral)",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 8,
+        "Rhomboids": 8,
+        "Lats": 8,
+        "Delts_Rear": 5,
+        "Traps_MidLower": 6,
+        "Biceps": 5
+      }
+    },
+    {
+      "exercise_id": "EX033",
+      "name": "Wide-Grip Seated Cable Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 10,
+        "Rhomboids": 8,
+        "Lats": 5,
+        "Delts_Rear": 7,
+        "Traps_MidLower": 7,
+        "Biceps": 4
+      }
+    },
+    {
+      "exercise_id": "EX034",
+      "name": "One-Arm Dumbbell Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Upper_Back": 7,
+        "Rhomboids": 6,
+        "Delts_Rear": 4,
+        "Biceps": 5,
+        "Brachialis_Forearms": 3
+      }
+    },
+    {
+      "exercise_id": "EX035",
+      "name": "One-Arm Cable Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 9,
+        "Upper_Back": 7,
+        "Rhomboids": 6,
+        "Delts_Rear": 4,
+        "Biceps": 5
+      }
+    },
+    {
+      "exercise_id": "EX036",
+      "name": "Machine High Row",
+      "category": "Back",
+      "movement_pattern": "Diagonal pull",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Lats": 8,
+        "Upper_Back": 9,
+        "Rhomboids": 7,
+        "Delts_Rear": 6,
+        "Traps_MidLower": 6,
+        "Biceps": 5
+      }
+    },
+    {
+      "exercise_id": "EX037",
+      "name": "Inverted Row",
+      "category": "Back",
+      "movement_pattern": "Horizontal pull",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Upper_Back": 8,
+        "Rhomboids": 8,
+        "Lats": 6,
+        "Delts_Rear": 6,
+        "Traps_MidLower": 6,
+        "Biceps": 5,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX038",
+      "name": "Face Pull",
+      "category": "Shoulders/Back",
+      "movement_pattern": "High horizontal pull",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Rear": 10,
+        "Rhomboids": 7,
+        "Traps_MidLower": 8,
+        "Upper_Back": 6,
+        "Brachialis_Forearms": 2
+      }
+    },
+    {
+      "exercise_id": "EX039",
+      "name": "Reverse Pec Deck",
+      "category": "Shoulders/Back",
+      "movement_pattern": "Horizontal abduction",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Rear": 10,
+        "Rhomboids": 6,
+        "Traps_MidLower": 6,
+        "Upper_Back": 4
+      }
+    },
+    {
+      "exercise_id": "EX040",
+      "name": "Cable Rear-Delt Fly",
+      "category": "Shoulders/Back",
+      "movement_pattern": "Horizontal abduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Rear": 10,
+        "Rhomboids": 5,
+        "Traps_MidLower": 5,
+        "Upper_Back": 3
+      }
+    },
+    {
+      "exercise_id": "EX041",
+      "name": "Barbell Shrug",
+      "category": "Back",
+      "movement_pattern": "Scapular elevation",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Traps_Upper": 10,
+        "Brachialis_Forearms": 3
+      }
+    },
+    {
+      "exercise_id": "EX042",
+      "name": "Dumbbell Shrug",
+      "category": "Back",
+      "movement_pattern": "Scapular elevation",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Traps_Upper": 10,
+        "Brachialis_Forearms": 3
+      }
+    },
+    {
+      "exercise_id": "EX043",
+      "name": "Farmer Carry",
+      "category": "Back/Core",
+      "movement_pattern": "Loaded carry",
+      "equipment": "Dumbbell/Trap bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Traps_Upper": 8,
+        "Brachialis_Forearms": 8,
+        "Abs": 4,
+        "Spinal_Erectors": 4,
+        "Glutes": 2
+      }
+    },
+    {
+      "exercise_id": "EX044",
+      "name": "Prone Y-Raise",
+      "category": "Back/Shoulders",
+      "movement_pattern": "Scapular upward rotation",
+      "equipment": "Bench/Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Traps_MidLower": 10,
+        "Delts_Rear": 4,
+        "Upper_Back": 4
+      }
+    },
+    {
+      "exercise_id": "EX045",
+      "name": "Standing Barbell Overhead Press",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Delts_Side": 5,
+        "Triceps": 6,
+        "Chest_Upper": 3,
+        "Abs": 3,
+        "Spinal_Erectors": 2
+      }
+    },
+    {
+      "exercise_id": "EX046",
+      "name": "Seated Barbell Overhead Press",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Delts_Side": 5,
+        "Triceps": 6,
+        "Chest_Upper": 3
+      }
+    },
+    {
+      "exercise_id": "EX047",
+      "name": "Seated Dumbbell Shoulder Press",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical press",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Delts_Side": 6,
+        "Triceps": 5,
+        "Chest_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX048",
+      "name": "Machine Shoulder Press",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical press",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Delts_Side": 6,
+        "Triceps": 5,
+        "Chest_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX049",
+      "name": "Arnold Press",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical press",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Delts_Side": 6,
+        "Triceps": 4,
+        "Chest_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX050",
+      "name": "Dumbbell Lateral Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder abduction",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Side": 10,
+        "Traps_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX051",
+      "name": "Cable Lateral Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder abduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Side": 10,
+        "Traps_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX052",
+      "name": "Machine Lateral Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder abduction",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Side": 10,
+        "Traps_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX053",
+      "name": "Leaning Cable Lateral Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder abduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Side": 10,
+        "Traps_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX054",
+      "name": "Upright Row (wide grip)",
+      "category": "Shoulders",
+      "movement_pattern": "Vertical pull",
+      "equipment": "Barbell/Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Side": 8,
+        "Traps_Upper": 7,
+        "Delts_Front": 3,
+        "Biceps": 2
+      }
+    },
+    {
+      "exercise_id": "EX055",
+      "name": "Dumbbell Front Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder flexion",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Chest_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX056",
+      "name": "Cable Front Raise",
+      "category": "Shoulders",
+      "movement_pattern": "Shoulder flexion",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Delts_Front": 10,
+        "Chest_Upper": 2
+      }
+    },
+    {
+      "exercise_id": "EX057",
+      "name": "Barbell Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 5
+      }
+    },
+    {
+      "exercise_id": "EX058",
+      "name": "EZ-Bar Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "EZ bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 5
+      }
+    },
+    {
+      "exercise_id": "EX059",
+      "name": "Dumbbell Supinating Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 5
+      }
+    },
+    {
+      "exercise_id": "EX060",
+      "name": "Incline Dumbbell Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "Long-muscle-length emphasis",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 4
+      }
+    },
+    {
+      "exercise_id": "EX061",
+      "name": "Preacher Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "EZ bar/Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 4
+      }
+    },
+    {
+      "exercise_id": "EX062",
+      "name": "Bayesian Cable Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "Long-muscle-length emphasis",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 4
+      }
+    },
+    {
+      "exercise_id": "EX063",
+      "name": "Cable Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 5
+      }
+    },
+    {
+      "exercise_id": "EX064",
+      "name": "Spider Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion",
+      "equipment": "Dumbbell/EZ bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Biceps": 10,
+        "Brachialis_Forearms": 4
+      }
+    },
+    {
+      "exercise_id": "EX065",
+      "name": "Hammer Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion neutral",
+      "equipment": "Dumbbells",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Brachialis_Forearms": 10,
+        "Biceps": 7
+      }
+    },
+    {
+      "exercise_id": "EX066",
+      "name": "Reverse Curl",
+      "category": "Arms",
+      "movement_pattern": "Elbow flexion pronated",
+      "equipment": "EZ bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Brachialis_Forearms": 10,
+        "Biceps": 4
+      }
+    },
+    {
+      "exercise_id": "EX067",
+      "name": "Cable Triceps Pushdown",
+      "category": "Arms",
+      "movement_pattern": "Elbow extension",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 10
+      }
+    },
+    {
+      "exercise_id": "EX068",
+      "name": "Rope Triceps Pushdown",
+      "category": "Arms",
+      "movement_pattern": "Elbow extension",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 10
+      }
+    },
+    {
+      "exercise_id": "EX069",
+      "name": "Overhead Cable Triceps Extension",
+      "category": "Arms",
+      "movement_pattern": "Elbow extension overhead",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "Long-head/long-muscle-length emphasis",
+      "ect_per_working_set": {
+        "Triceps": 10
+      }
+    },
+    {
+      "exercise_id": "EX070",
+      "name": "Overhead Dumbbell Triceps Extension",
+      "category": "Arms",
+      "movement_pattern": "Elbow extension overhead",
+      "equipment": "Dumbbell",
+      "confidence": "Moderate",
+      "notes": "Long-head emphasis",
+      "ect_per_working_set": {
+        "Triceps": 10
+      }
+    },
+    {
+      "exercise_id": "EX071",
+      "name": "EZ-Bar Skull Crusher",
+      "category": "Arms",
+      "movement_pattern": "Elbow extension",
+      "equipment": "EZ bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 10
+      }
+    },
+    {
+      "exercise_id": "EX072",
+      "name": "Close-Grip Bench Press",
+      "category": "Arms/Chest",
+      "movement_pattern": "Horizontal press",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 10,
+        "Chest_Mid": 6,
+        "Delts_Front": 4
+      }
+    },
+    {
+      "exercise_id": "EX073",
+      "name": "Bench Dip (upright)",
+      "category": "Arms",
+      "movement_pattern": "Dip",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 9,
+        "Chest_Lower": 4,
+        "Delts_Front": 3
+      }
+    },
+    {
+      "exercise_id": "EX074",
+      "name": "Triceps Dip (upright)",
+      "category": "Arms",
+      "movement_pattern": "Dip",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Triceps": 10,
+        "Chest_Lower": 5,
+        "Delts_Front": 3
+      }
+    },
+    {
+      "exercise_id": "EX075",
+      "name": "Wrist Curl",
+      "category": "Forearms",
+      "movement_pattern": "Wrist flexion",
+      "equipment": "Barbell/Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Brachialis_Forearms": 10
+      }
+    },
+    {
+      "exercise_id": "EX076",
+      "name": "Reverse Wrist Curl",
+      "category": "Forearms",
+      "movement_pattern": "Wrist extension",
+      "equipment": "Barbell/Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Brachialis_Forearms": 10
+      }
+    },
+    {
+      "exercise_id": "EX077",
+      "name": "High-Bar Back Squat",
+      "category": "Legs",
+      "movement_pattern": "Knee-dominant squat",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10,
+        "Glutes": 8,
+        "Adductors": 5,
+        "Spinal_Erectors": 3,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX078",
+      "name": "Low-Bar Back Squat",
+      "category": "Legs",
+      "movement_pattern": "Hip-dominant squat",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Quads": 8,
+        "Adductors": 6,
+        "Spinal_Erectors": 4,
+        "Hamstrings": 2
+      }
+    },
+    {
+      "exercise_id": "EX079",
+      "name": "Front Squat",
+      "category": "Legs",
+      "movement_pattern": "Knee-dominant squat",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10,
+        "Glutes": 6,
+        "Adductors": 4,
+        "Spinal_Erectors": 3,
+        "Abs": 3
+      }
+    },
+    {
+      "exercise_id": "EX080",
+      "name": "Hack Squat",
+      "category": "Legs",
+      "movement_pattern": "Knee-dominant squat",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10,
+        "Glutes": 6,
+        "Adductors": 4
+      }
+    },
+    {
+      "exercise_id": "EX081",
+      "name": "Pendulum Squat",
+      "category": "Legs",
+      "movement_pattern": "Knee-dominant squat",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10,
+        "Glutes": 7,
+        "Adductors": 4
+      }
+    },
+    {
+      "exercise_id": "EX082",
+      "name": "Smith Machine Squat",
+      "category": "Legs",
+      "movement_pattern": "Squat",
+      "equipment": "Smith",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 9,
+        "Glutes": 7,
+        "Adductors": 4
+      }
+    },
+    {
+      "exercise_id": "EX083",
+      "name": "Leg Press (medium stance)",
+      "category": "Legs",
+      "movement_pattern": "Knee-dominant press",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10,
+        "Glutes": 7,
+        "Adductors": 4
+      }
+    },
+    {
+      "exercise_id": "EX084",
+      "name": "Leg Press (high/wide stance)",
+      "category": "Legs",
+      "movement_pattern": "Hip-dominant press",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Adductors": 8,
+        "Quads": 7,
+        "Hamstrings": 2
+      }
+    },
+    {
+      "exercise_id": "EX085",
+      "name": "Leg Extension",
+      "category": "Legs",
+      "movement_pattern": "Knee extension",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10
+      }
+    },
+    {
+      "exercise_id": "EX086",
+      "name": "Bulgarian Split Squat",
+      "category": "Legs",
+      "movement_pattern": "Unilateral squat",
+      "equipment": "Dumbbell/Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 9,
+        "Glutes": 9,
+        "Adductors": 4,
+        "Abs": 2
+      }
+    },
+    {
+      "exercise_id": "EX087",
+      "name": "Walking Lunge",
+      "category": "Legs",
+      "movement_pattern": "Unilateral squat",
+      "equipment": "Dumbbell/Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Quads": 8,
+        "Adductors": 4,
+        "Hamstrings": 2
+      }
+    },
+    {
+      "exercise_id": "EX088",
+      "name": "Reverse Lunge",
+      "category": "Legs",
+      "movement_pattern": "Unilateral squat",
+      "equipment": "Dumbbell/Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Quads": 8,
+        "Adductors": 4
+      }
+    },
+    {
+      "exercise_id": "EX089",
+      "name": "Step-Up",
+      "category": "Legs",
+      "movement_pattern": "Unilateral squat",
+      "equipment": "Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Quads": 8,
+        "Adductors": 3
+      }
+    },
+    {
+      "exercise_id": "EX090",
+      "name": "Sissy Squat",
+      "category": "Legs",
+      "movement_pattern": "Knee extension",
+      "equipment": "Bodyweight/Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Quads": 10
+      }
+    },
+    {
+      "exercise_id": "EX091",
+      "name": "Romanian Deadlift",
+      "category": "Legs",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Barbell/Dumbbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10,
+        "Glutes": 8,
+        "Spinal_Erectors": 5,
+        "Adductors": 3,
+        "Brachialis_Forearms": 2
+      }
+    },
+    {
+      "exercise_id": "EX092",
+      "name": "Stiff-Leg Deadlift",
+      "category": "Legs",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10,
+        "Glutes": 8,
+        "Spinal_Erectors": 5,
+        "Adductors": 3
+      }
+    },
+    {
+      "exercise_id": "EX093",
+      "name": "Conventional Deadlift",
+      "category": "Legs/Back",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 8,
+        "Spinal_Erectors": 8,
+        "Hamstrings": 6,
+        "Quads": 5,
+        "Traps_Upper": 5,
+        "Upper_Back": 4,
+        "Brachialis_Forearms": 4,
+        "Adductors": 3
+      }
+    },
+    {
+      "exercise_id": "EX094",
+      "name": "Sumo Deadlift",
+      "category": "Legs/Back",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Adductors": 8,
+        "Quads": 6,
+        "Hamstrings": 5,
+        "Spinal_Erectors": 6,
+        "Traps_Upper": 4
+      }
+    },
+    {
+      "exercise_id": "EX095",
+      "name": "Trap-Bar Deadlift",
+      "category": "Legs/Back",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Trap bar",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 8,
+        "Quads": 7,
+        "Hamstrings": 5,
+        "Spinal_Erectors": 6,
+        "Traps_Upper": 4,
+        "Brachialis_Forearms": 4
+      }
+    },
+    {
+      "exercise_id": "EX096",
+      "name": "Barbell Hip Thrust",
+      "category": "Legs",
+      "movement_pattern": "Hip extension",
+      "equipment": "Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 10,
+        "Hamstrings": 3,
+        "Quads": 2
+      }
+    },
+    {
+      "exercise_id": "EX097",
+      "name": "Glute Bridge",
+      "category": "Legs",
+      "movement_pattern": "Hip extension",
+      "equipment": "Bodyweight/Barbell",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Hamstrings": 3
+      }
+    },
+    {
+      "exercise_id": "EX098",
+      "name": "Cable Pull-Through",
+      "category": "Legs",
+      "movement_pattern": "Hip hinge",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Hamstrings": 6,
+        "Spinal_Erectors": 2
+      }
+    },
+    {
+      "exercise_id": "EX099",
+      "name": "45° Back Extension (glute bias)",
+      "category": "Legs/Back",
+      "movement_pattern": "Hip extension",
+      "equipment": "Machine/Bench",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 9,
+        "Hamstrings": 7,
+        "Spinal_Erectors": 4
+      }
+    },
+    {
+      "exercise_id": "EX100",
+      "name": "45° Back Extension (erector bias)",
+      "category": "Back",
+      "movement_pattern": "Spinal extension",
+      "equipment": "Machine/Bench",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Spinal_Erectors": 10,
+        "Glutes": 5,
+        "Hamstrings": 4
+      }
+    },
+    {
+      "exercise_id": "EX101",
+      "name": "Seated Leg Curl",
+      "category": "Legs",
+      "movement_pattern": "Knee flexion",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10
+      }
+    },
+    {
+      "exercise_id": "EX102",
+      "name": "Lying Leg Curl",
+      "category": "Legs",
+      "movement_pattern": "Knee flexion",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10
+      }
+    },
+    {
+      "exercise_id": "EX103",
+      "name": "Standing Single-Leg Curl",
+      "category": "Legs",
+      "movement_pattern": "Knee flexion",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10
+      }
+    },
+    {
+      "exercise_id": "EX104",
+      "name": "Nordic Hamstring Curl",
+      "category": "Legs",
+      "movement_pattern": "Knee flexion",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Hamstrings": 10,
+        "Glutes": 2
+      }
+    },
+    {
+      "exercise_id": "EX105",
+      "name": "Hip Abduction Machine",
+      "category": "Legs",
+      "movement_pattern": "Hip abduction",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 10
+      }
+    },
+    {
+      "exercise_id": "EX106",
+      "name": "Cable Hip Abduction",
+      "category": "Legs",
+      "movement_pattern": "Hip abduction",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Glutes": 10
+      }
+    },
+    {
+      "exercise_id": "EX107",
+      "name": "Hip Adduction Machine",
+      "category": "Legs",
+      "movement_pattern": "Hip adduction",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Adductors": 10
+      }
+    },
+    {
+      "exercise_id": "EX108",
+      "name": "Copenhagen Adduction",
+      "category": "Legs/Core",
+      "movement_pattern": "Hip adduction",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Adductors": 10,
+        "Abs": 3
+      }
+    },
+    {
+      "exercise_id": "EX109",
+      "name": "Standing Calf Raise",
+      "category": "Calves",
+      "movement_pattern": "Plantar flexion straight-knee",
+      "equipment": "Machine/Smith",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Calves_Gastroc": 10,
+        "Calves_Soleus": 4
+      }
+    },
+    {
+      "exercise_id": "EX110",
+      "name": "Seated Calf Raise",
+      "category": "Calves",
+      "movement_pattern": "Plantar flexion bent-knee",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Calves_Soleus": 10,
+        "Calves_Gastroc": 3
+      }
+    },
+    {
+      "exercise_id": "EX111",
+      "name": "Leg Press Calf Raise",
+      "category": "Calves",
+      "movement_pattern": "Plantar flexion straight-knee",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Calves_Gastroc": 10,
+        "Calves_Soleus": 4
+      }
+    },
+    {
+      "exercise_id": "EX112",
+      "name": "Donkey Calf Raise",
+      "category": "Calves",
+      "movement_pattern": "Plantar flexion straight-knee",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Calves_Gastroc": 10,
+        "Calves_Soleus": 4
+      }
+    },
+    {
+      "exercise_id": "EX113",
+      "name": "Cable Crunch",
+      "category": "Core",
+      "movement_pattern": "Spinal flexion",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 10
+      }
+    },
+    {
+      "exercise_id": "EX114",
+      "name": "Machine Crunch",
+      "category": "Core",
+      "movement_pattern": "Spinal flexion",
+      "equipment": "Machine",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 10
+      }
+    },
+    {
+      "exercise_id": "EX115",
+      "name": "Hanging Leg Raise",
+      "category": "Core",
+      "movement_pattern": "Hip flexion/posterior tilt",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 9,
+        "Brachialis_Forearms": 2
+      }
+    },
+    {
+      "exercise_id": "EX116",
+      "name": "Reverse Crunch",
+      "category": "Core",
+      "movement_pattern": "Posterior pelvic tilt",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 10
+      }
+    },
+    {
+      "exercise_id": "EX117",
+      "name": "Ab Wheel Rollout",
+      "category": "Core",
+      "movement_pattern": "Anti-extension",
+      "equipment": "Wheel",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 10,
+        "Lats": 2,
+        "Triceps": 2
+      }
+    },
+    {
+      "exercise_id": "EX118",
+      "name": "Plank",
+      "category": "Core",
+      "movement_pattern": "Anti-extension",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 8,
+        "Glutes": 2,
+        "Delts_Front": 2
+      }
+    },
+    {
+      "exercise_id": "EX119",
+      "name": "Pallof Press",
+      "category": "Core",
+      "movement_pattern": "Anti-rotation",
+      "equipment": "Cable",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 8
+      }
+    },
+    {
+      "exercise_id": "EX120",
+      "name": "Side Plank",
+      "category": "Core",
+      "movement_pattern": "Lateral anti-flexion",
+      "equipment": "Bodyweight",
+      "confidence": "Moderate",
+      "notes": "",
+      "ect_per_working_set": {
+        "Abs": 8,
+        "Glutes": 3
+      }
+    }
+  ]
+}
