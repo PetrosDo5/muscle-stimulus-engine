@@ -173,7 +173,7 @@ export default function HomeScreen() {
       )}
       <Button
         label="View workout history"
-        onPress={() => router.push("/history")}
+        onPress={() => router.push("/(tabs)/workouts")}
         style={styles.historyButton}
         variant="secondary"
       />

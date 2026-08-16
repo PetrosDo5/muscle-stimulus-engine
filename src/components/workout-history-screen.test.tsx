@@ -1,6 +1,6 @@
 import { fireEvent, render } from "@testing-library/react-native";
 import { router } from "expo-router";
-import WorkoutHistoryScreen from "@/app/history";
+import WorkoutHistoryRoute from "@/app/history";
 import type { WorkoutSession } from "@/domain/model/types";
 import {
   defaultAccessSnapshot,
@@ -64,7 +64,7 @@ describe("workout history screen", () => {
   });
 
   test("shows completed workouts and opens one for editing", async () => {
-    const screen = await render(<WorkoutHistoryScreen />);
+    const screen = await render(<WorkoutHistoryRoute />);
 
     expect(screen.getByText("Your training, day by day.")).toBeTruthy();
     expect(screen.getByText("Jump to today")).toBeTruthy();

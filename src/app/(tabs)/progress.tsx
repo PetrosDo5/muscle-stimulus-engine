@@ -436,7 +436,7 @@ function PremiumProgressScreen() {
       </View>
       <Button
         label={`Open workout calendar · ${history.length} saved`}
-        onPress={() => router.push("/history")}
+        onPress={() => router.push("/(tabs)/workouts")}
         style={styles.calendarButton}
         variant="secondary"
       />

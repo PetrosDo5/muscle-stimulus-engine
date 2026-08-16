@@ -19,6 +19,10 @@ import { useAppStore } from "@/state/app-store";
 
 type HistoryView = "calendar" | "all";
 
+type WorkoutHistoryScreenProps = {
+  showBack?: boolean;
+};
+
 function formatWorkoutDate(workout: WorkoutSession): string {
   return new Date(workout.startedAt).toLocaleDateString(undefined, {
     weekday: "long",
@@ -68,7 +72,9 @@ function WorkoutHistoryCard({ workout }: { workout: WorkoutSession }) {
   );
 }
 
-export default function WorkoutHistoryScreen() {
+export function WorkoutHistoryScreen({
+  showBack = true,
+}: WorkoutHistoryScreenProps) {
   const history = useAppStore((state) => state.history);
   const access = useAppStore((state) => state.access);
   const fullHistory = canUseFeature(access, "full_history");
@@ -106,11 +112,13 @@ export default function WorkoutHistoryScreen() {
 
   return (
     <Screen testID="workout-history-screen">
-      <Pressable hitSlop={12} onPress={() => router.back()}>
-        <AppText variant="label" color={colors.muted}>
-          ← Back
-        </AppText>
-      </Pressable>
+      {showBack ? (
+        <Pressable hitSlop={12} onPress={() => router.back()}>
+          <AppText variant="label" color={colors.muted}>
+            ← Back
+          </AppText>
+        </Pressable>
+      ) : null}
 
       <PageHeader
         badge={fullHistory ? `${history.length} saved` : "Free plan"}
@@ -193,6 +201,10 @@ export default function WorkoutHistoryScreen() {
       ) : null}
     </Screen>
   );
+}
+
+export default function WorkoutHistoryRoute() {
+  return <WorkoutHistoryScreen />;
 }
 
 const styles = StyleSheet.create({

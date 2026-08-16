@@ -16,6 +16,11 @@ const icons: Record<string, SymbolViewProps["name"]> = {
     android: "fitness_center",
     web: "fitness_center",
   },
+  workouts: {
+    ios: "calendar",
+    android: "history",
+    web: "history",
+  },
   muscles: {
     ios: "figure.strengthtraining.traditional",
     android: "body_system",
@@ -55,7 +60,8 @@ export default function TabLayout() {
       })}
     >
       <Tabs.Screen name="home" options={{ title: "Home" }} />
-      <Tabs.Screen name="workout" options={{ title: "Workout" }} />
+      <Tabs.Screen name="workout" options={{ title: "Start" }} />
+      <Tabs.Screen name="workouts" options={{ title: "Workouts" }} />
       <Tabs.Screen name="muscles" options={{ title: "Muscles" }} />
       <Tabs.Screen name="progress" options={{ title: "Progress" }} />
       <Tabs.Screen name="settings" options={{ title: "Settings" }} />
@@ -75,7 +81,7 @@ const styles = StyleSheet.create({
     boxShadow: "0 -8px 18px rgba(0, 0, 0, 0.22)",
     elevation: 12,
   },
-  label: { fontSize: 10, fontWeight: "700", letterSpacing: 0.2 },
+  label: { fontSize: 9, fontWeight: "700", letterSpacing: 0.1 },
   fallbackIcon: {
     width: 22,
     height: 22,

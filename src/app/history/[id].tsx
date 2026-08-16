@@ -59,7 +59,7 @@ export default function EditWorkoutScreen() {
 
   const closeWithoutSaving = () => {
     cancelEditingWorkout();
-    router.dismissTo("/history");
+    router.dismissTo("/(tabs)/workouts");
   };
 
   const saveChanges = () => {
@@ -69,12 +69,12 @@ export default function EditWorkoutScreen() {
       "Workout updated",
       "Your changes were saved to the same workout.",
     );
-    router.dismissTo("/history");
+    router.dismissTo("/(tabs)/workouts");
   };
 
   const deleteSavedWorkout = () => {
     if (!deleteWorkout(workout.id)) return;
-    router.dismissTo("/history");
+    router.dismissTo("/(tabs)/workouts");
   };
 
   return (

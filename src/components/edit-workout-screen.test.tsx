@@ -65,6 +65,6 @@ describe("saved workout editor", () => {
     await fireEvent.press(screen.getByText("Yes, delete workout"));
 
     expect(useAppStore.getState().history).toHaveLength(0);
-    expect(router.dismissTo).toHaveBeenCalledWith("/history");
+    expect(router.dismissTo).toHaveBeenCalledWith("/(tabs)/workouts");
   });
 });
