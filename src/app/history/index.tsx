@@ -28,13 +28,6 @@ function formatWorkoutDate(workout: WorkoutSession): string {
   });
 }
 
-function formatWorkoutTime(workout: WorkoutSession): string {
-  return new Date(workout.startedAt).toLocaleTimeString(undefined, {
-    hour: "2-digit",
-    minute: "2-digit",
-  });
-}
-
 function WorkoutHistoryCard({ workout }: { workout: WorkoutSession }) {
   const startEditingWorkout = useAppStore((state) => state.startEditingWorkout);
   const workingSets = calculateSessionStimulus(
@@ -52,9 +45,7 @@ function WorkoutHistoryCard({ workout }: { workout: WorkoutSession }) {
       <View style={styles.cardHeading}>
         <View style={styles.cardCopy}>
           <AppText variant="heading">{formatWorkoutDate(workout)}</AppText>
-          <AppText variant="caption">
-            {formatWorkoutTime(workout)} · model {workout.modelVersion}
-          </AppText>
+          <AppText variant="caption">Saved workout</AppText>
         </View>
         <AppText variant="label" color={colors.accent}>
           View & edit →

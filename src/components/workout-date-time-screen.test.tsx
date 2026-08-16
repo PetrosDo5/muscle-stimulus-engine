@@ -17,7 +17,7 @@ jest.mock("expo-router", () => ({
   useLocalSearchParams: () => ({ target: "current" }),
 }));
 
-describe("workout date and time screen", () => {
+describe("workout date screen", () => {
   beforeEach(() => {
     (router.back as jest.Mock).mockClear();
     useAppStore.setState({
@@ -47,20 +47,18 @@ describe("workout date and time screen", () => {
     });
   });
 
-  test("defaults to the workout time and saves a user-selected clock time", async () => {
+  test("keeps time out of the UI and confirms the selected date", async () => {
     const screen = await render(<WorkoutDateTimeScreen />);
 
-    expect(screen.getByText("When did this workout happen?")).toBeTruthy();
-    expect(screen.getByDisplayValue("18")).toBeTruthy();
-    expect(screen.getByDisplayValue("30")).toBeTruthy();
+    expect(screen.getByText("Choose the day")).toBeTruthy();
+    expect(screen.queryByLabelText("Workout hour")).toBeNull();
+    expect(screen.queryByLabelText("Workout minute")).toBeNull();
 
-    await fireEvent.changeText(screen.getByLabelText("Workout hour"), "09");
-    await fireEvent.changeText(screen.getByLabelText("Workout minute"), "05");
-    await fireEvent.press(screen.getByText("Confirm date & continue"));
+    await fireEvent.press(screen.getByText("Use this date"));
 
     const savedDate = new Date(useAppStore.getState().currentWorkout.startedAt);
-    expect(savedDate.getHours()).toBe(9);
-    expect(savedDate.getMinutes()).toBe(5);
+    expect(savedDate.getHours()).toBe(18);
+    expect(savedDate.getMinutes()).toBe(30);
     expect(useAppStore.getState().currentWorkoutDateCustomized).toBe(true);
     expect(router.back).toHaveBeenCalledTimes(1);
   });

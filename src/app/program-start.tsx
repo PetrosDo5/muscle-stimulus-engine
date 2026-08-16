@@ -184,14 +184,12 @@ export default function ProgramStartScreen() {
             {validSelectedDate ? (
               <View style={styles.dateRow}>
                 <View style={styles.copy}>
-                  <AppText variant="caption">WORKOUT DATE & TIME</AppText>
+                  <AppText variant="caption">WORKOUT DATE</AppText>
                   <AppText variant="label">
-                    {selectedDate.toLocaleString(undefined, {
+                    {selectedDate.toLocaleDateString(undefined, {
                       weekday: "short",
                       month: "short",
                       day: "numeric",
-                      hour: "2-digit",
-                      minute: "2-digit",
                     })}
                   </AppText>
                 </View>

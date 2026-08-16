@@ -30,11 +30,6 @@ export function ExerciseResult({
   onFavorite: () => void;
   locked?: boolean;
 }) {
-  const primary = Object.entries(exercise.ect_per_working_set)
-    .sort(([, a], [, b]) => b - a)
-    .slice(0, 2)
-    .map(([muscle]) => muscle.replaceAll("_", " "))
-    .join(" · ");
   const shortDescription = getExerciseShortDescription(exercise.description);
 
   return (
@@ -44,9 +39,6 @@ export function ExerciseResult({
         <AppText variant="caption" color={colors.accent}>
           {exercise.category} · {exercise.subcategory}
         </AppText>
-        <AppText variant="caption">
-          {exercise.equipment} · {exercise.movement_pattern}
-        </AppText>
         <AppText
           color={colors.muted}
           numberOfLines={2}
@@ -54,20 +46,7 @@ export function ExerciseResult({
         >
           {shortDescription}
         </AppText>
-        <View style={styles.resultFooter}>
-          <AppText variant="caption" color={colors.lime}>
-            {primary}
-          </AppText>
-          {locked ? (
-            <PremiumBadge label="LOCKED" />
-          ) : (
-            <View style={styles.detailsPill}>
-              <AppText variant="caption" color={colors.accent}>
-                View details →
-              </AppText>
-            </View>
-          )}
-        </View>
+        {locked ? <PremiumBadge label="LOCKED" /> : null}
       </View>
       <Pressable
         accessibilityLabel={
@@ -177,8 +156,7 @@ export default function ExercisePickerScreen() {
       <View style={styles.heading}>
         <View>
           <AppText variant="caption" color={colors.accent}>
-            {availableExercises.length} EXERCISES · MODEL{" "}
-            {stimulusModel.model_version}
+            TAP AN EXERCISE TO SEE DETAILS
           </AppText>
           <AppText variant="title">
             {editorTarget === "editing"
@@ -193,7 +171,7 @@ export default function ExercisePickerScreen() {
       <TextInput
         autoFocus
         onChangeText={setQuery}
-        placeholder="Search movement or equipment"
+        placeholder="Search exercises"
         placeholderTextColor={colors.muted}
         style={styles.search}
         value={query}
@@ -315,20 +293,5 @@ const styles = StyleSheet.create({
   resultCard: { flexDirection: "row", gap: 10, padding: 15 },
   resultCopy: { flex: 1, gap: 3 },
   shortDescription: { fontSize: 13, lineHeight: 18, marginTop: 4 },
-  resultFooter: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    gap: 12,
-    marginTop: 5,
-  },
-  detailsPill: {
-    borderRadius: 999,
-    borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: colors.surfaceRaised,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-  },
   star: { width: 34, alignItems: "center", paddingTop: 3 },
 });

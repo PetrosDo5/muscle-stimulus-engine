@@ -3,15 +3,12 @@ import { useEffect } from "react";
 import { StyleSheet, View } from "react-native";
 import { Button } from "@/components/button";
 import { Card } from "@/components/card";
-import { ExplainerCard } from "@/components/explainer-card";
 import { PageHeader } from "@/components/page-header";
 import { ProgressBar } from "@/components/progress-bar";
 import { Screen } from "@/components/screen";
 import { SectionHeader } from "@/components/section-header";
-import { StatusPill } from "@/components/status-pill";
 import { AppText } from "@/components/typography";
-import { colors, statusColors } from "@/constants/colors";
-import { getMuscleName } from "@/domain/model/names";
+import { colors } from "@/constants/colors";
 import { stimulusModel } from "@/domain/model/registry";
 import {
   calculateWeeklyCompletion,
@@ -25,15 +22,13 @@ export default function HomeScreen() {
   const prepareCurrentWorkoutDate = useAppStore(
     (state) => state.prepareCurrentWorkoutDate,
   );
+  const setWorkoutStartedAt = useAppStore((state) => state.setWorkoutStartedAt);
   const history = useAppStore((state) => state.history);
   const startEditingWorkout = useAppStore((state) => state.startEditingWorkout);
   const weeklySessions = sessionsInCurrentWeek(history);
-  const sessions =
-    currentWorkout.exercises.length > 0
-      ? [...weeklySessions, currentWorkout]
-      : weeklySessions;
+  const hasDraft = currentWorkout.exercises.length > 0;
   const completion = calculateWeeklyCompletion(
-    sessions,
+    weeklySessions,
     stimulusModel,
     profile.trainingDays,
   );
@@ -42,180 +37,110 @@ export default function HomeScreen() {
       (total, muscle) => total + Math.min(muscle.completionRatio, 1),
       0,
     ) / completion.length;
-  const undertrained = [...completion]
-    .sort((a, b) => a.completionRatio - b.completionRatio)
-    .slice(0, 3);
-  const lowestCoverageMuscle = undertrained[0];
   const weeklyPercentage = Math.round(average * 100);
-  const weeklyStatus =
-    weeklySessions.length === 0
-      ? { label: "Waiting for your first session", color: colors.mutedStrong }
-      : average < 0.8
-        ? { label: "Week in progress", color: colors.amber }
-        : average <= 1.1
-          ? { label: "Strong weekly coverage", color: colors.accent }
-          : { label: "High weekly coverage", color: colors.blue };
-  const nextStep =
-    currentWorkout.exercises.length > 0
-      ? {
-          title: "Your workout is ready to continue.",
-          body: `${currentWorkout.exercises.length} exercises are already in the draft. Finish logging when you are ready.`,
-          label: "Continue workout",
-        }
-      : weeklySessions.length === 0
-        ? {
-            title: "Start with one focused workout.",
-            body: "Choose the date first, add your exercises, and the weekly map will update as you log working sets.",
-            label: "Start a workout",
-          }
-        : {
-            title: lowestCoverageMuscle
-              ? `${getMuscleName(lowestCoverageMuscle.muscleId)} has the lowest coverage right now.`
-              : "Open the muscle map before planning your next workout.",
-            body: "Use this as a planning signal, not a command. Open the muscle map to see every contribution before choosing your next workout.",
-            label: "Open muscle map",
-          };
 
   useEffect(() => {
     prepareCurrentWorkoutDate();
   }, [prepareCurrentWorkoutDate]);
 
+  const startToday = () => {
+    setWorkoutStartedAt(new Date().toISOString(), "current");
+    router.push("/(tabs)/workout");
+  };
+
   return (
     <Screen testID="home-screen">
       <PageHeader
-        badge={`Model ${stimulusModel.model_version}`}
-        description="A calm overview of this week, what has been logged, and the clearest next step."
-        eyebrow="Your dashboard"
-        title="Welcome back. Let’s make the week clear."
+        description={
+          hasDraft
+            ? "Your unfinished workout is waiting for you."
+            : "Start now, choose another date, or use one of your programs."
+        }
+        eyebrow="Home"
+        title={hasDraft ? "Ready to continue?" : "Ready to train?"}
       />
 
-      <Card style={styles.heroCard}>
-        <View style={styles.heroTop}>
-          <View>
-            <AppText variant="caption" color={colors.accent}>
-              WEEKLY MUSCLE COVERAGE
-            </AppText>
-            <AppText variant="display">{weeklyPercentage}%</AppText>
-          </View>
-          <StatusPill color={weeklyStatus.color} label={weeklyStatus.label} />
-        </View>
-        <ProgressBar progress={average} height={10} />
-        <AppText color={colors.mutedStrong}>
-          Average progress toward the weekly target across all 22 muscle
-          regions, based on your {profile.trainingDays}-day schedule.
-        </AppText>
-        <View style={styles.heroFooter}>
-          <AppText variant="caption">
-            {weeklySessions.length} completed{" "}
-            {weeklySessions.length === 1 ? "session" : "sessions"}
-          </AppText>
-          <AppText variant="caption" color={colors.muted}>
-            Resets every Monday
+      <Card style={styles.startCard}>
+        <View style={styles.startIcon}>
+          <AppText variant="heading" color={colors.accentInk}>
+            +
           </AppText>
         </View>
-      </Card>
-
-      <SectionHeader eyebrow="Next step" title="What to do now" />
-      <ExplainerCard
-        description={nextStep.body}
-        symbol="→"
-        title={nextStep.title}
-        tone={weeklySessions.length === 0 ? "blue" : "accent"}
-      >
+        <View style={styles.startCopy}>
+          <AppText variant="title">
+            {hasDraft ? "Continue workout" : "Start today's workout"}
+          </AppText>
+          <AppText color={colors.mutedStrong}>
+            {hasDraft
+              ? `${currentWorkout.exercises.length} exercise${currentWorkout.exercises.length === 1 ? "" : "s"} already added.`
+              : "Add exercises, log your sets, and save when you are done."}
+          </AppText>
+        </View>
         <Button
-          label={nextStep.label}
-          onPress={() =>
-            currentWorkout.exercises.length > 0 || weeklySessions.length === 0
-              ? router.push("/(tabs)/workout")
-              : router.push("/(tabs)/muscles")
-          }
+          label={hasDraft ? "Continue" : "Start workout"}
+          onPress={hasDraft ? () => router.push("/(tabs)/workout") : startToday}
+          testID="quick-start-workout"
         />
-      </ExplainerCard>
-
-      <SectionHeader
-        description="The three regions furthest from their weekly range. Tap one to see exactly which exercises contributed."
-        eyebrow="Plan with context"
-        title="Lowest weekly coverage"
-        detail="Tap for details"
-      />
-      <View style={styles.priorityGrid}>
-        {undertrained.map((muscle) => (
-          <Card
-            key={muscle.muscleId}
-            style={styles.priorityCard}
-            onPress={() =>
-              router.push({
-                pathname: "/muscle/[id]",
-                params: { id: muscle.muscleId },
-              })
-            }
-          >
-            <AppText variant="label">{getMuscleName(muscle.muscleId)}</AppText>
-            <AppText variant="title" color={statusColors[muscle.status]}>
-              {Math.round(muscle.completionRatio * 100)}%
-            </AppText>
-            <ProgressBar
-              color={statusColors[muscle.status]}
-              height={6}
-              progress={muscle.displayRatio / 1.5}
+        {!hasDraft ? (
+          <View style={styles.startOptions}>
+            <Button
+              label="Choose another date"
+              onPress={() =>
+                router.push({
+                  pathname: "/workout-date-time",
+                  params: { target: "current" },
+                })
+              }
+              style={styles.optionButton}
+              variant="secondary"
             />
-            <AppText variant="caption">
-              {Math.max(0, Math.round(muscle.targetEct - muscle.ect))} stimulus
-              points to target
-            </AppText>
-          </Card>
-        ))}
-      </View>
+            <Button
+              label="Use a program"
+              onPress={() => router.push("/programs")}
+              style={styles.optionButton}
+              variant="ghost"
+            />
+          </View>
+        ) : null}
+      </Card>
 
-      <SectionHeader
-        eyebrow="Workout"
-        description="Your draft is saved automatically to this account."
-        title="Workout workspace"
-      />
-      <Card style={styles.workoutCard}>
-        <View style={styles.workoutCopy}>
-          <AppText variant="heading">
-            {currentWorkout.exercises.length > 0
-              ? `${currentWorkout.exercises.length} exercises added`
-              : "Nothing drafted yet"}
-          </AppText>
-          <AppText variant="caption">
-            {new Date(currentWorkout.startedAt).toLocaleDateString(undefined, {
-              weekday: "short",
-              month: "short",
-              day: "numeric",
-            })}{" "}
-            ·{" "}
-            {new Date(currentWorkout.startedAt).toLocaleTimeString(undefined, {
-              hour: "2-digit",
-              minute: "2-digit",
-            })}
+      <SectionHeader title="This week" />
+      <Card style={styles.weekCard}>
+        <View style={styles.weekTop}>
+          <View style={styles.weekCopy}>
+            <AppText variant="heading">
+              {weeklySessions.length} workout
+              {weeklySessions.length === 1 ? "" : "s"} completed
+            </AppText>
+            <AppText variant="caption">
+              {weeklyPercentage}% of your weekly muscle targets
+            </AppText>
+          </View>
+          <AppText variant="title" color={colors.accent}>
+            {weeklyPercentage}%
           </AppText>
         </View>
+        <ProgressBar progress={average} height={8} />
         <Button
-          label={
-            currentWorkout.exercises.length > 0
-              ? "Continue workout"
-              : "Choose date & start"
-          }
-          onPress={() => router.push("/(tabs)/workout")}
+          label="See muscle details"
+          onPress={() => router.push("/(tabs)/muscles")}
+          variant="ghost"
         />
       </Card>
 
       <SectionHeader
-        description="Open any saved workout to review or edit it."
-        title="Recent activity"
+        {...(history.length > 0 ? { detail: `${history.length} saved` } : {})}
+        title="Recent workouts"
       />
       {history.length === 0 ? (
         <Card style={styles.emptyCard}>
-          <AppText variant="heading">No completed sessions yet</AppText>
-          <AppText color={colors.muted}>
-            Finish your first workout and it will appear here, in your calendar,
-            and in Progress.
+          <AppText variant="heading">No saved workouts yet</AppText>
+          <AppText color={colors.mutedStrong}>
+            Your finished workouts will appear here.
           </AppText>
         </Card>
       ) : (
-        history.slice(0, 3).map((workout) => (
+        history.slice(0, 2).map((workout) => (
           <Card
             key={workout.id}
             onPress={() => {
@@ -227,7 +152,7 @@ export default function HomeScreen() {
             }}
             style={styles.activityRow}
           >
-            <View>
+            <View style={styles.activityCopy}>
               <AppText variant="label">
                 {new Date(workout.startedAt).toLocaleDateString(undefined, {
                   weekday: "long",
@@ -236,17 +161,18 @@ export default function HomeScreen() {
                 })}
               </AppText>
               <AppText variant="caption">
-                {workout.exercises.length} exercises · saved workout
+                {workout.exercises.length} exercise
+                {workout.exercises.length === 1 ? "" : "s"}
               </AppText>
             </View>
             <AppText variant="label" color={colors.accent}>
-              View & edit →
+              Open →
             </AppText>
           </Card>
         ))
       )}
       <Button
-        label="Open workout calendar"
+        label="View workout history"
         onPress={() => router.push("/history")}
         style={styles.historyButton}
         variant="secondary"
@@ -256,34 +182,38 @@ export default function HomeScreen() {
 }
 
 const styles = StyleSheet.create({
-  heroCard: {
-    gap: 16,
+  startCard: {
+    gap: 18,
     backgroundColor: colors.accentSoft,
-    borderColor: colors.borderStrong,
+    borderColor: colors.accent,
   },
-  heroTop: {
+  startIcon: {
+    width: 46,
+    height: 46,
+    borderRadius: 15,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.accent,
+  },
+  startCopy: { gap: 6 },
+  startOptions: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
+  optionButton: { flex: 1, minWidth: 170 },
+  weekCard: { gap: 14 },
+  weekTop: {
     flexDirection: "row",
-    flexWrap: "wrap",
+    alignItems: "center",
     justifyContent: "space-between",
-    alignItems: "flex-start",
-    gap: 12,
+    gap: 16,
   },
-  heroFooter: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    flexWrap: "wrap",
-    gap: 8,
-  },
-  priorityGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
-  priorityCard: { minWidth: 210, flex: 1, gap: 9, padding: 17 },
-  workoutCard: { gap: 18 },
-  workoutCopy: { gap: 5 },
+  weekCopy: { flex: 1, gap: 3 },
   emptyCard: { alignItems: "flex-start", gap: 8 },
   activityRow: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
+    gap: 14,
     marginBottom: 8,
   },
+  activityCopy: { flex: 1, gap: 3 },
   historyButton: { marginTop: 4 },
 });

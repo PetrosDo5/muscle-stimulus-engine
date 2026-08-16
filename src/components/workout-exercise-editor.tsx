@@ -86,7 +86,7 @@ function SetRow({ exercise, set, index, target = "current" }: SetRowProps) {
           variant="caption"
           color={set.isWarmup ? colors.amber : colors.muted}
         >
-          W
+          Warm
         </AppText>
       </Pressable>
       <Pressable
@@ -125,9 +125,7 @@ export function WorkoutExerciseEditor({
           }
         >
           <AppText variant="heading">{modelExercise.name}</AppText>
-          <AppText variant="caption">
-            {modelExercise.equipment} · {modelExercise.confidence} confidence
-          </AppText>
+          <AppText variant="caption">{modelExercise.equipment}</AppText>
         </Pressable>
         <Pressable
           accessibilityLabel={`Remove ${modelExercise.name}`}
@@ -149,7 +147,7 @@ export function WorkoutExerciseEditor({
           REPS
         </AppText>
         <AppText variant="caption" style={styles.warmupLabel}>
-          WARM
+          WARM-UP
         </AppText>
         <View style={styles.deleteSpacer} />
       </View>
@@ -166,7 +164,7 @@ export function WorkoutExerciseEditor({
 
       <View style={styles.setActions}>
         <Button
-          label="+ Working set"
+          label="+ Set"
           onPress={() => addSet(exercise.id, false, target)}
           variant="secondary"
           style={styles.flexButton}
@@ -228,7 +226,7 @@ const styles = StyleSheet.create({
     fontWeight: "700",
   },
   warmup: {
-    width: 48,
+    width: 54,
     height: 40,
     borderRadius: 12,
     alignItems: "center",
@@ -238,7 +236,7 @@ const styles = StyleSheet.create({
   warmupActive: { borderWidth: 1, borderColor: colors.amber },
   setLabel: { width: 34, textAlign: "center" },
   inputLabel: { flex: 1, minWidth: 65, textAlign: "center" },
-  warmupLabel: { width: 48, textAlign: "center" },
+  warmupLabel: { width: 54, textAlign: "center", fontSize: 9 },
   deleteSpacer: { width: 10 },
   setActions: { flexDirection: "row", gap: 8 },
   flexButton: { flex: 1, paddingHorizontal: 8 },

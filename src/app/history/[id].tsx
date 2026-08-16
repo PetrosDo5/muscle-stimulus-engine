@@ -89,13 +89,7 @@ export default function EditWorkoutScreen() {
             day: "numeric",
           })}
         </AppText>
-        <AppText color={colors.muted}>
-          {new Date(workout.startedAt).toLocaleTimeString(undefined, {
-            hour: "2-digit",
-            minute: "2-digit",
-          })}{" "}
-          · model {workout.modelVersion}
-        </AppText>
+        <AppText color={colors.muted}>Update exercises, sets, or date.</AppText>
       </View>
 
       <View style={styles.metrics}>
@@ -122,7 +116,7 @@ export default function EditWorkoutScreen() {
       >
         <View style={styles.dateCopy}>
           <AppText variant="caption" color={colors.accent}>
-            WORKOUT DATE & TIME
+            WORKOUT DATE
           </AppText>
           <AppText variant="heading">
             {new Date(workout.startedAt).toLocaleDateString(undefined, {
@@ -130,12 +124,6 @@ export default function EditWorkoutScreen() {
               month: "long",
               day: "numeric",
               year: "numeric",
-            })}
-          </AppText>
-          <AppText variant="caption">
-            {new Date(workout.startedAt).toLocaleTimeString(undefined, {
-              hour: "2-digit",
-              minute: "2-digit",
             })}
           </AppText>
         </View>

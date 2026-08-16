@@ -20,7 +20,7 @@ describe("exercise picker card", () => {
       />,
     );
 
-    expect(screen.getByText("View details →")).toBeTruthy();
+    expect(screen.getByText(exercise.name)).toBeTruthy();
     expect(
       screen.getByText(/Lie on a flat bench with your eyes under the bar/),
     ).toBeTruthy();
